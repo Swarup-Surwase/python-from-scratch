@@ -1,0 +1,195 @@
+#First Thing Everyone do when he starts PYTHON.....:-
+print("Hello World")
+
+#Type Conversion
+a = int(input())
+b = int(input())
+print()
+
+
+
+
+c = str(8)
+d = int("1")
+
+
+
+
+#Operator
+a = input()
+print(len(a) > 7)
+
+
+
+print(10 <= 11)
+
+
+
+a = input()
+b = input()
+print(a[:3] == b[:3])
+
+
+
+
+a = int(input())
+print((a>25) and (a<75))
+
+
+
+
+#Conditional Statements
+a = int(input())
+if a==0: 
+    print("Zero")
+elif a>0:
+    print("Positive")
+else:
+    print("Negative")
+
+
+
+
+a = int(input())
+b = int(input())
+c = int(input())
+if (a > b)and (a >c):
+    print(a)
+elif (b>a) and (b>c):
+    print(b)
+else:
+    print(c)
+
+
+
+
+#Loops
+a = int(input())
+count = 1
+while count<=a:
+    print(count)
+    count += 1
+
+
+
+
+a = int(input())
+c = 0
+for i in range(1,a):
+    if a%i == 0:
+        c += i
+    else: 
+        pass
+if c == a:
+    print("Perfect Number")
+else:
+    print("Not a Perfect Number")
+
+
+
+
+#String Methods
+a = input()
+print(a.replace("-","/"))
+
+
+
+
+a = input()
+up = False
+lo = False
+dec = False 
+for c in a:
+    if c.isupper():
+        up = True
+    if c.islower():
+        lo = True
+    if c.isdecimal():
+        dec = True
+        
+if up and lo and dec:
+    print("Valid Password")
+    
+else:
+    print("Invalid Password")
+
+
+
+
+#Nested Loops & Nested Conditional Statements
+a = int(input())
+c = 0
+for i in range(1,a+1):
+    for j in range(i+1,a+1):
+        for k in range(j+1,a+1):
+            if i+j+k == a:
+                c += 1
+print(c)
+
+
+
+
+a = int(input())
+b = int(input())
+s = 0
+if a<b:
+    s = a
+else:
+    s = b
+gcd = 1
+for i in range(2,s+1):
+    if a%i == 0 and b%i == 0:
+       gcd = i
+       continue   
+print(gcd)
+
+
+   
+
+#Data Structures
+programming_languages_list = ["Python", "Java", "Ruby", "C", "C++", "Go", "R", "JavaScript", "Swift", "PHP", "Kotlin", "Perl"]
+# Write your code here
+i = int(input())
+for c in range(0,i):
+    n = int(input())
+    print(programming_languages_list[n])
+    
+
+
+
+a = input()
+list = a.split()
+print(list[::-1])
+
+
+
+
+a = input()
+tup = ()
+for c in a:
+    tup = tup + (c,)
+print(tup)
+
+
+
+
+#Functions
+def say_wishes(arg_1):
+    # Write your code here
+    print("Welcome",name)
+name = input()
+say_wishes(name)
+
+
+
+
+def second_character(arg_1):
+    # Complete this function
+    print(word[1])
+word = input()
+# Call the second_character function
+second_character(word)
+
+
+
+
